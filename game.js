@@ -1,5 +1,4 @@
 // Guess Game in the browser
-// The HTML is minimal; the game runs entirely from this JavaScript file.
 
 let min = 1;
 let max = 100;
@@ -17,7 +16,7 @@ function startGame() {
 function ask() {
   const input = prompt("Enter your guess (1 to 100):");
 
-  // If the user cancels the prompt, stop the game
+
   if (input === null) {
     alert("Game ended.");
     return;
